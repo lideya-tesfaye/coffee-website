@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EthioCulture – Ethiopian Heritage Marketplace</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:'Segoe UI',sans-serif;background:linear-gradient(135deg,#8B4513 0%,#D2691E 100%);color:#333;line-height:1.6;}
+    .section{margin:4rem auto;background:rgba(255,255,255,.9);border-radius:10px;padding:2rem;box-shadow:0 4px 8px rgba(0,0,0,.1);max-width:1200px;}
+    .section h2{text-align:center;color:#8B4513;margin-bottom:1rem;font-size:2rem;}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;}
+    .card{border:1px solid #ddd;border-radius:8px;overflow:hidden;text-align:center;transition:transform .3s;cursor:pointer;background:white;}
+    .card:hover{transform:scale(1.05);}
+    .card img{width:100%;height:180px;object-fit:cover;}
+    .card h3{padding:.5rem;font-size:1.1rem;}
+    footer{background:rgba(0,0,0,.8);color:#fff;text-align:center;padding:1rem;margin-top:2rem;}
+    .subnav{display:flex;justify-content:center;gap:1rem;margin-bottom:1.5rem;flex-wrap:wrap;}
+    .subnav button{background:#A0522D;color:#fff;padding:.6rem 1.2rem;border:none;border-radius:25px;font-weight:bold;cursor:pointer;transition:.3s;}
+    .subnav button:hover{background:#8B4513;transform:scale(1.05);}
+  </style>
+</head>
+<body>
+
+  <main>
+    <!-- Coffee Trading Section -->
+    <section id="coffee" class="section">
+      <h2>Ethiopian Coffee Trading</h2>
+      <p style="text-align:center;margin-bottom:1.5rem;">
+        Explore Ethiopia’s finest coffee — raw, roasted, unroasted, and ground.
+      </p>
+
+      <div class="grid" id="coffee-type-gallery">
+        <div class="card">
+          <img src="img/ethiopia-yirgacheffe-aricha-gr1-natural-green-coffee-beans-stonex-specialty-coffee-1_1080x.webp" alt="Raw Coffee">
+          <h3>Raw Coffee</h3>
+        </div>
+        <div class="card">
+          <img src="img/download (3).jpg" alt="Roasted Coffee">
+          <h3>Roasted Coffee</h3>
+        </div>
+        <div class="card">
+          <img src="img/download (4).jpg" alt="Unroasted Coffee">
+          <h3>Unroasted Coffee</h3>
+        </div>
+        <div class="card">
+          <img src="img/images (2).jpg" alt="Ground Coffee">
+          <h3>Ground Coffee</h3>
+        </div>
+      </div>
+
+      <hr style="margin:2rem 0;">
+
+      <!-- Category navigation buttons -->
+      <div class="subnav" id="coffee-subnav">
+        <button onclick="window.location.href='./raw.html'">Raw Coffee</button>
+        <button onclick="window.location.href='./roasted.html'">Roasted Coffee</button>
+        <button onclick="window.location.href='./unroasted.html'">Unroasted Coffee</button>
+        <button onclick="window.location.href='./ground.html'">Ground Coffee</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 EthioCulture – All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
